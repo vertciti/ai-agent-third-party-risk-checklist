@@ -1,0 +1,11 @@
+# W1 v0.1 high-risk view — the T3 gating items
+
+Draft section 3.1: at T3 these should be treated as gating. A bank that cannot revoke, trace or bound the agent is not ready for bounded autonomy, whatever the rest of the assessment says. Items 7.2 and 7.3 gate only where the agent touches payments. There is deliberately no total score: a score is how a failed kill switch hides behind forty good answers.
+
+| # | Owner | Gate | Assessment question | Evidence | Asked when |
+|---|---|---|---|---|---|
+| 5.1 | shared | T3 gate | **Immediate revocation:** all agent credentials, tokens, and integrations can be revoked by the bank in minutes, and revocation has been rehearsed | Revocation runbook; T2–T3: dated rehearsal record | None |
+| 6.5 | shared | T3 gate | **Authorization chain:** for any consequential action, can the bank trace *who authorized what*: the human or policy that set the bounds, the instruction that triggered the action, and the approvals applied? | Worked trace of one real or test action, end to end | None |
+| 6.6 | provider | T3 gate | **Audit trail completeness:** logs capture instruction, context accessed, tools called with parameters, outputs, approvals, and timestamps — tamper-evident and clock-synchronized | Log sample (redacted) matched against the §3.3 specification | None |
+| 7.2 | shared | T3 gate | **Authorization chain to the message:** for any released payment, can the bank trace the policy or human that set the bounds, the triggering instruction, the agent identity, approvals applied, and the resulting message identifiers — end to end, without asking the provider to reconstruct it by hand? | Worked trace linking instruction, approval record, and message/end-to-end references for one real or test payment | The agent prepares, initiates, or releases payments. |
+| 7.3 | bank | T3 gate | **Limits enforced outside the agent:** per-payment, per-counterparty, per-day and aggregate limits, allowed accounts, currencies, value dates and cut-off behavior are checked by a system the agent cannot edit; breaching a limit blocks or escalates, never self-approves | Limit configuration and enforcement architecture; dated test showing a blocked over-limit attempt | The agent prepares, initiates, or releases payments. |

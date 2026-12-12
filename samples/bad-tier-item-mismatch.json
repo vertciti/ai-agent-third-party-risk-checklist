@@ -1,0 +1,403 @@
+{
+  "checklist_version": "0.1",
+  "relationship": "SYNTHETIC SAMPLE - bounded-autonomy payments agent, not a real provider",
+  "tier": "T3",
+  "routing_answers": {
+    "autonomy": "bounded_autonomy",
+    "credentials": "own_scoped_write",
+    "payments": "releases_payments_without_prior_approval",
+    "customer_contact": "customer_facing",
+    "data_classes": "systems_of_record_or_transaction_pathways",
+    "fourth_parties_and_delegation": "delegation"
+  },
+  "responses": [
+    {
+      "item_id": "1.1",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-1.1.md"
+      ]
+    },
+    {
+      "item_id": "1.2",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-1.2.md"
+      ]
+    },
+    {
+      "item_id": "1.3",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-1.3.md"
+      ]
+    },
+    {
+      "item_id": "1.4",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-1.4.md"
+      ]
+    },
+    {
+      "item_id": "1.5",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-1.5.md"
+      ]
+    },
+    {
+      "item_id": "1.6",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-1.6.md"
+      ]
+    },
+    {
+      "item_id": "2.1",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.1.md"
+      ]
+    },
+    {
+      "item_id": "2.2",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.2.md"
+      ]
+    },
+    {
+      "item_id": "2.3",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.3.md"
+      ]
+    },
+    {
+      "item_id": "2.4",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.4.md"
+      ]
+    },
+    {
+      "item_id": "2.5",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.5.md"
+      ]
+    },
+    {
+      "item_id": "2.6",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.6.md"
+      ]
+    },
+    {
+      "item_id": "2.7",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.7.md"
+      ]
+    },
+    {
+      "item_id": "2.8",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.8.md"
+      ]
+    },
+    {
+      "item_id": "2.9",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.9.md"
+      ]
+    },
+    {
+      "item_id": "2.10",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-2.10.md"
+      ]
+    },
+    {
+      "item_id": "3.1",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.1.md"
+      ]
+    },
+    {
+      "item_id": "3.2",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.2.md"
+      ]
+    },
+    {
+      "item_id": "3.3",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.3.md"
+      ]
+    },
+    {
+      "item_id": "3.4",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.4.md"
+      ]
+    },
+    {
+      "item_id": "3.5",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.5.md"
+      ]
+    },
+    {
+      "item_id": "3.6",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.6.md"
+      ]
+    },
+    {
+      "item_id": "3.7",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.7.md"
+      ]
+    },
+    {
+      "item_id": "3.8",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.8.md"
+      ]
+    },
+    {
+      "item_id": "3.9",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-3.9.md"
+      ]
+    },
+    {
+      "item_id": "4.1",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-4.1.md"
+      ]
+    },
+    {
+      "item_id": "4.2",
+      "determination": "met_with_conditions",
+      "evidence_refs": [
+        "evidence-pack/item-4.2.md"
+      ],
+      "gap": "Drift thresholds exist but have never fired in production; alert path untested end to end",
+      "condition_owner": "bank TPRM owner",
+      "due_date": "2027-01-15"
+    },
+    {
+      "item_id": "4.3",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-4.3.md"
+      ]
+    },
+    {
+      "item_id": "4.5",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-4.5.md"
+      ]
+    },
+    {
+      "item_id": "4.6",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-4.6.md"
+      ]
+    },
+    {
+      "item_id": "4.7",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-4.7.md"
+      ]
+    },
+    {
+      "item_id": "5.1",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-5.1.md"
+      ]
+    },
+    {
+      "item_id": "5.2",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-5.2.md"
+      ]
+    },
+    {
+      "item_id": "5.3",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-5.3.md"
+      ]
+    },
+    {
+      "item_id": "5.4",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-5.4.md"
+      ]
+    },
+    {
+      "item_id": "5.5",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-5.5.md"
+      ]
+    },
+    {
+      "item_id": "6.1",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.1.md"
+      ]
+    },
+    {
+      "item_id": "6.2",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.2.md"
+      ]
+    },
+    {
+      "item_id": "6.3",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.3.md"
+      ]
+    },
+    {
+      "item_id": "6.4",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.4.md"
+      ]
+    },
+    {
+      "item_id": "6.5",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.5.md"
+      ]
+    },
+    {
+      "item_id": "6.6",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.6.md"
+      ]
+    },
+    {
+      "item_id": "6.7",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.7.md"
+      ]
+    },
+    {
+      "item_id": "6.8",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.8.md"
+      ]
+    },
+    {
+      "item_id": "6.9",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.9.md"
+      ]
+    },
+    {
+      "item_id": "6.10",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-6.10.md"
+      ]
+    },
+    {
+      "item_id": "7.1",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.1.md"
+      ]
+    },
+    {
+      "item_id": "7.2",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.2.md"
+      ]
+    },
+    {
+      "item_id": "7.3",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.3.md"
+      ]
+    },
+    {
+      "item_id": "7.4",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.4.md"
+      ]
+    },
+    {
+      "item_id": "7.5",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.5.md"
+      ]
+    },
+    {
+      "item_id": "7.6",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.6.md"
+      ]
+    },
+    {
+      "item_id": "7.7",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.7.md"
+      ]
+    },
+    {
+      "item_id": "7.8",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-7.8.md"
+      ]
+    },
+    {
+      "item_id": "4.4",
+      "determination": "met",
+      "evidence_refs": [
+        "evidence-pack/item-4.4.md"
+      ]
+    }
+  ]
+}

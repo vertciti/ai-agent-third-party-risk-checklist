@@ -1,0 +1,1736 @@
+{
+  "schema_version": "1.0",
+  "checklist": {
+    "title": "Third-Party Risk Assessment Checklist for AI-Agent Systems",
+    "version": "0.1",
+    "author": "Jiahui Miao",
+    "status": "public discussion draft; not a standard or certification",
+    "source_file": "w1-v01-fulldraft-2026-12-10.md",
+    "source_md5": "c72d41f8912e0c6aaca56917269823c1",
+    "item_count": 55,
+    "determinations": [
+      "met",
+      "met_with_conditions",
+      "not_met",
+      "not_applicable"
+    ],
+    "derived_fields_note": "question, evidence and tiers_as_printed are verbatim from the draft tables. owner (bank/provider/shared), machine applicability, critical/gating and section-level mapping are pack metadata. Items 7.1-7.8 print T2-T3 and carry the payment_initiation condition because draft section 1.7 is the payment scenario expanding item 6.10."
+  },
+  "items": [
+    {
+      "id": "1.1",
+      "section": {
+        "id": "1.1",
+        "title": "Planning — before any agent touches bank systems"
+      },
+      "question": "Is there a written statement of purpose and **permission boundary**: what the agent is for, which systems and data classes it may touch, and what it must never do?",
+      "evidence": "One-to-two-page boundary statement, approved by the bank's accountable owner",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.1 Planning",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "1.2",
+      "section": {
+        "id": "1.1",
+        "title": "Planning — before any agent touches bank systems"
+      },
+      "question": "Has the relationship been tiered by autonomy × permission (§0.3), and is the activity identified as critical or not, with reasons?",
+      "evidence": "Tiering record; critical-activity determination",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.1 Planning",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "1.3",
+      "section": {
+        "id": "1.1",
+        "title": "Planning — before any agent touches bank systems"
+      },
+      "question": "Are the human decision points named — which actions require prior approval, which are reviewed after the fact, and which are prohibited outright?",
+      "evidence": "Approval matrix by action type",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.1 Planning",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "1.4",
+      "section": {
+        "id": "1.1",
+        "title": "Planning — before any agent touches bank systems"
+      },
+      "question": "What is the worst credible single failure (wrong payment, data exposure, customer harm), and is its size bounded by design rather than by hope?",
+      "evidence": "Failure-mode note with quantified bounds (limits, caps, data scope)",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.1 Planning",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "1.5",
+      "section": {
+        "id": "1.1",
+        "title": "Planning — before any agent touches bank systems"
+      },
+      "question": "Can the bank operate without the agent — manual fallback, degraded mode, and the time to switch?",
+      "evidence": "Fallback description; at T3, a dated exercise record",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.1 Planning",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "1.6",
+      "section": {
+        "id": "1.1",
+        "title": "Planning — before any agent touches bank systems"
+      },
+      "question": "Are customer impacts identified: disclosure where customers interact with the agent, complaint routing, and correction of agent errors affecting customers?",
+      "evidence": "Customer-impact note; complaint path",
+      "tiers_as_printed": "T1–T3 where customer-facing",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": "customer_facing",
+          "condition_description": "The agent is customer-facing."
+        },
+        {
+          "tier": "T2",
+          "condition": "customer_facing",
+          "condition_description": "The agent is customer-facing."
+        },
+        {
+          "tier": "T3",
+          "condition": "customer_facing",
+          "condition_description": "The agent is customer-facing."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.1 Planning",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.1",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Agent identity:** does each deployed agent have a distinct, verifiable identity (not a shared human account), and can the bank enumerate every agent instance acting for it?",
+      "evidence": "Identity architecture note; sample instance registry",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.2",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Model and component disclosure:** which models, versions, and major components run the agent, who provides them, and where are they hosted?",
+      "evidence": "Component inventory naming fourth parties",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.3",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Data provenance and use:** what bank or customer data may the provider retain, for how long, and is any of it used to train models for others?",
+      "evidence": "Data-use statement; retention schedule; training opt-out in writing",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.4",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Evaluation records:** what was the agent tested on before release — task success, refusal of out-of-scope requests, prompt-injection and tool-misuse cases — and what were the results, including failures?",
+      "evidence": "Evaluation summary with dates, scope, and failure counts; T3: full report or independent review",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.5",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Change history:** how often do model, prompts, tools, or policies change, and can the provider show what changed, when, and why for the last several releases?",
+      "evidence": "Versioned changelog sample",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.6",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Operator governance:** who at the provider can change the agent's permissions or instructions, and is that power separated and logged?",
+      "evidence": "Access-control note naming roles, not just titles",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.7",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Security basics, agent-weighted:** credential storage, secrets rotation, network egress controls, and isolation between customers' agents and data",
+      "evidence": "Security summary; T3: penetration-test or equivalent review summary within 12 months",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.8",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Incident history:** material agent incidents in the last 24 months — including near misses where bounds held — and what changed afterward",
+      "evidence": "Incident register extract, or signed statement of none",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.9",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Financial and continuity basics:** can the provider support the service for the contract term, and what happens to the bank's configurations and logs if it cannot?",
+      "evidence": "Proportionate financial summary; continuity note",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "2.10",
+      "section": {
+        "id": "1.2",
+        "title": "Due diligence and selection — who and what is actually being trusted"
+      },
+      "question": "**Subcontractor chain:** every fourth party that can see bank data or affect agent behavior, with function and jurisdiction",
+      "evidence": "Fourth-party list, kept current by contract",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.2 Due Diligence and Third-Party Selection",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.1",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Autonomy ceiling in the contract:** action types, per-action and aggregate limits, data classes, and hours of operation, stated as terms rather than product settings alone",
+      "evidence": "Contract schedule mirroring the §1.1 boundary statement",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.2",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Human takeover and kill switch:** the bank can suspend the agent immediately, unilaterally, without provider cooperation or penalty",
+      "evidence": "Contract clause plus technical description of the switch",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.3",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Audit and log rights:** bank access to complete action logs (§1.6), retention period, export format, and survival of access after termination",
+      "evidence": "Log specification attached to contract",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.4",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Incident notification:** what counts as a notifiable agent incident (including out-of-bounds attempts that were blocked), and the clock for notifying the bank",
+      "evidence": "Notification clause with hours, not \"promptly\"",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.5",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Change control:** advance notice and bank approval rights for model changes, new tools, new fourth parties, or permission expansion; emergency-change path defined",
+      "evidence": "Change clause with notice periods by change class",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.6",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**No training, no secondary use:** bank and customer data excluded from training and from other customers' service, with deletion duties",
+      "evidence": "Data clause consistent with item 2.3",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.7",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Responsibility for agent actions:** who bears loss when the agent acts inside its bounds but wrongly, outside its bounds, or on manipulated input",
+      "evidence": "Liability allocation that names these three cases explicitly",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.8",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Fourth-party flow-down:** the provider's duties on security, logging, and notification bind its model and tool suppliers, or gaps are named",
+      "evidence": "Flow-down clause or named-gap schedule",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "3.9",
+      "section": {
+        "id": "1.3",
+        "title": "Contract negotiation — bounds that survive a dispute"
+      },
+      "question": "**Exit and portability:** return of configurations, prompts and policies the bank paid to develop, logs, and data, in usable formats, with timelines",
+      "evidence": "Exit schedule; T3: tested export sample",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.3 Contract Negotiation",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "4.1",
+      "section": {
+        "id": "1.4",
+        "title": "Ongoing monitoring — behavior, not just uptime"
+      },
+      "question": "**Action monitoring:** does the bank see what the agent did — volumes, action types, limit utilization, blocked attempts — at a cadence matched to tier?",
+      "evidence": "Monitoring report sample; T3: near-real-time feed or dashboard access",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.4 Ongoing Monitoring",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "4.2",
+      "section": {
+        "id": "1.4",
+        "title": "Ongoing monitoring — behavior, not just uptime"
+      },
+      "question": "**Behavioral drift:** are outputs and action patterns compared against the tested baseline, and what deviation triggers review or suspension?",
+      "evidence": "Drift metrics and thresholds; last review record",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.4 Ongoing Monitoring",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "4.3",
+      "section": {
+        "id": "1.4",
+        "title": "Ongoing monitoring — behavior, not just uptime"
+      },
+      "question": "**Permission hygiene:** periodic re-certification that credentials, tools, and data access still match the boundary statement — nothing accumulated quietly",
+      "evidence": "Dated re-certification records",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.4 Ongoing Monitoring",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "4.4",
+      "section": {
+        "id": "1.4",
+        "title": "Ongoing monitoring — behavior, not just uptime"
+      },
+      "question": "**Human oversight in practice:** approval queues show real review (rejections, edits, time spent), not rubber-stamping; reviewers can explain what they approve",
+      "evidence": "Approval statistics; sampling of reviewed actions",
+      "tiers_as_printed": "T2",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.4 Ongoing Monitoring",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "4.5",
+      "section": {
+        "id": "1.4",
+        "title": "Ongoing monitoring — behavior, not just uptime"
+      },
+      "question": "**Exception and incident trend:** blocked actions, overrides, complaints, and near misses trended, with named owner for each open item",
+      "evidence": "Exception register with aging",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.4 Ongoing Monitoring",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "4.6",
+      "section": {
+        "id": "1.4",
+        "title": "Ongoing monitoring — behavior, not just uptime"
+      },
+      "question": "**Reassessment triggers:** model or fourth-party change, tier drift, material incident, volume growth beyond plan, or new customer use each force reassessment without waiting for the annual cycle",
+      "evidence": "Trigger list in the monitoring plan; evidence a trigger has fired and been honored, if any has occurred",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.4 Ongoing Monitoring",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "4.7",
+      "section": {
+        "id": "1.4",
+        "title": "Ongoing monitoring — behavior, not just uptime"
+      },
+      "question": "**Provider health:** financial, staffing, or ownership changes at the provider and key fourth parties, monitored proportionately",
+      "evidence": "Annual refresh note; event-driven notice under contract",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.4 Ongoing Monitoring",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "5.1",
+      "section": {
+        "id": "1.5",
+        "title": "Termination and exit — revocation is a control, not an afterthought"
+      },
+      "question": "**Immediate revocation:** all agent credentials, tokens, and integrations can be revoked by the bank in minutes, and revocation has been rehearsed",
+      "evidence": "Revocation runbook; T2–T3: dated rehearsal record",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": true,
+      "gating": {
+        "tiers": [
+          "T3"
+        ],
+        "source": "Draft section 3.1, item 4"
+      },
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.5 Termination",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "5.2",
+      "section": {
+        "id": "1.5",
+        "title": "Termination and exit — revocation is a control, not an afterthought"
+      },
+      "question": "**In-flight work:** what happens to actions prepared but not completed at suspension or termination — nothing completes silently afterward",
+      "evidence": "Cut-off procedure in runbook",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.5 Termination",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "5.3",
+      "section": {
+        "id": "1.5",
+        "title": "Termination and exit — revocation is a control, not an afterthought"
+      },
+      "question": "**Data return and destruction:** bank and customer data returned, then destroyed at provider and fourth parties, with proof",
+      "evidence": "Destruction certificate process named in contract",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.5 Termination",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "5.4",
+      "section": {
+        "id": "1.5",
+        "title": "Termination and exit — revocation is a control, not an afterthought"
+      },
+      "question": "**Log survival:** action logs remain available to the bank for the full retention period after exit, in the contracted format",
+      "evidence": "Exit schedule (§3.9) plus export test at T3",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.5 Termination",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "5.5",
+      "section": {
+        "id": "1.5",
+        "title": "Termination and exit — revocation is a control, not an afterthought"
+      },
+      "question": "**Successor operation:** configurations and policies are documented well enough that the bank or a successor can reproduce the control environment, if not the agent itself",
+      "evidence": "Configuration export and documentation sample",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Part IV C.5 Termination",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.1",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Instruction hierarchy:** whose instructions does the agent obey when bank policy, user requests, and content it reads (emails, documents, web pages) conflict — and is untrusted content treated as data, never as instruction?",
+      "evidence": "Instruction-hierarchy design note; injection test results (item 2.4)",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.2",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Prompt-injection and tool-misuse defenses:** input screening, tool allow-lists, parameter validation, and confirmation for irreversible actions, tested adversarially",
+      "evidence": "Control description plus dated adversarial test summary",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.3",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Least-privilege tools:** each tool the agent can call is individually justified, scoped (read vs. write, which records, which amounts), and denied by default beyond the list",
+      "evidence": "Tool inventory with scope per tool",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.4",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Credential model:** the agent acts under its own scoped, short-lived, revocable credentials — never a human's password, never a standing administrator key",
+      "evidence": "Credential architecture note; rotation records",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.5",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Authorization chain:** for any consequential action, can the bank trace *who authorized what*: the human or policy that set the bounds, the instruction that triggered the action, and the approvals applied?",
+      "evidence": "Worked trace of one real or test action, end to end",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": true,
+      "gating": {
+        "tiers": [
+          "T3"
+        ],
+        "source": "Draft section 3.1, item 4"
+      },
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.6",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Audit trail completeness:** logs capture instruction, context accessed, tools called with parameters, outputs, approvals, and timestamps — tamper-evident and clock-synchronized",
+      "evidence": "Log sample (redacted) matched against the §3.3 specification",
+      "tiers_as_printed": "T1–T3",
+      "applicability": [
+        {
+          "tier": "T1",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": true,
+      "gating": {
+        "tiers": [
+          "T3"
+        ],
+        "source": "Draft section 3.1, item 4"
+      },
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.7",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Multi-agent responsibility:** where agents delegate to other agents or services, responsibility and limits follow the delegation; no agent can grant authority it does not hold",
+      "evidence": "Delegation design note; limit-inheritance test",
+      "tiers_as_printed": "T3, and T2 where delegation exists",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "delegation",
+          "condition_description": "Agents delegate to other agents or services."
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.8",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Human supervision evidence:** supervision is demonstrated by records — reviews performed, suspensions exercised, thresholds tuned — not by an organization chart",
+      "evidence": "Supervision records for the last period",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.9",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Failure behavior:** on uncertainty, tool failure, or conflicting data the agent stops and escalates rather than improvising; safe-state behavior is specified and tested",
+      "evidence": "Failure-mode specification; test cases",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": null,
+          "condition_description": null
+        },
+        {
+          "tier": "T3",
+          "condition": null,
+          "condition_description": null
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "provider",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "6.10",
+      "section": {
+        "id": "1.6",
+        "title": "The agent-specific surface — where conventional assessment goes blind"
+      },
+      "question": "**Transaction initiation (summary item):** where the agent prepares or initiates payments or account movements, the authorization chain (§6.5), limits (§3.1), and message-level traceability hold end to end, including ISO 20022 payment messages",
+      "evidence": "Transaction trace sample; detailed items in §1.7",
+      "tiers_as_printed": "T2–T3 where applicable",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "transaction_initiation",
+          "condition_description": "The agent prepares or initiates payments or account movements."
+        },
+        {
+          "tier": "T3",
+          "condition": "transaction_initiation",
+          "condition_description": "The agent prepares or initiates payments or account movements."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting: Part IV A; C.2-C.4; D.1 Oversight and Accountability",
+        "basis": "section-level, from draft section 2"
+      }
+    },
+    {
+      "id": "7.1",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Role in the message chain:** exactly which messages can the agent create, modify, approve, or release (for example, prepare a pain.001 vs. release value), and which steps are reserved to bank systems or named humans?",
+      "evidence": "Message-by-message permission matrix naming the applicable scheme usage guidelines",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    },
+    {
+      "id": "7.2",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Authorization chain to the message:** for any released payment, can the bank trace the policy or human that set the bounds, the triggering instruction, the agent identity, approvals applied, and the resulting message identifiers — end to end, without asking the provider to reconstruct it by hand?",
+      "evidence": "Worked trace linking instruction, approval record, and message/end-to-end references for one real or test payment",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": true,
+      "gating": {
+        "tiers": [
+          "T3"
+        ],
+        "source": "Draft section 3.1, item 4"
+      },
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    },
+    {
+      "id": "7.3",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Limits enforced outside the agent:** per-payment, per-counterparty, per-day and aggregate limits, allowed accounts, currencies, value dates and cut-off behavior are checked by a system the agent cannot edit; breaching a limit blocks or escalates, never self-approves",
+      "evidence": "Limit configuration and enforcement architecture; dated test showing a blocked over-limit attempt",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": true,
+      "gating": {
+        "tiers": [
+          "T3"
+        ],
+        "source": "Draft section 3.1, item 4"
+      },
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    },
+    {
+      "id": "7.4",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Beneficiary and instruction integrity:** new or changed beneficiaries, account details, or standing instructions require out-of-band human verification; content the agent reads (invoices, email, documents) can propose payment data but can never by itself authorize it",
+      "evidence": "Beneficiary-change procedure; injection and invoice-fraud test cases tied to items 6.1–6.2",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    },
+    {
+      "id": "7.5",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Duplicate, replay and cut-off safety:** idempotency or duplicate detection on resubmission, behavior on timeouts and unknown status, and no silent re-release after a cut-off or suspension",
+      "evidence": "Duplicate/replay test records; unknown-status runbook consistent with item 5.2",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "shared",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    },
+    {
+      "id": "7.6",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Status, rejection and return handling:** pain.002/pacs.002 rejections, pacs.004 returns, and return requests are routed to a named human queue with reason codes preserved; the agent does not quietly repair and resend a rejected payment on changed data",
+      "evidence": "Exception-queue procedure; sample rejection and return traces with dispositions",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    },
+    {
+      "id": "7.7",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Reconciliation:** agent action logs reconcile to account reporting (camt.052/053/054 or the bank's equivalent) and to the general ledger at a cadence matched to tier; breaks age visibly and have owners",
+      "evidence": "Reconciliation report sample; break-aging register",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    },
+    {
+      "id": "7.8",
+      "section": {
+        "id": "1.7",
+        "title": "Payment scenario — agent-initiated transactions on ISO 20022 message rails"
+      },
+      "question": "**Sanctions, fraud and compliance screening position:** screening happens at a point the agent cannot bypass or reorder, and an agent-prepared payment receives no lighter screening than a human-prepared one",
+      "evidence": "Flow diagram showing screening position; attestation from the bank's compliance owner, not only the provider",
+      "tiers_as_printed": "T2–T3",
+      "applicability": [
+        {
+          "tier": "T2",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        },
+        {
+          "tier": "T3",
+          "condition": "payment_initiation",
+          "condition_description": "The agent prepares, initiates, or releases payments."
+        }
+      ],
+      "critical": false,
+      "gating": null,
+      "owner": "bank",
+      "mapping": {
+        "interagency_guidance_2023": "Cross-cutting (expansion of item 6.10): Part IV A; C.2-C.4; D.1",
+        "basis": "section-level, from draft section 2; 1.7 inherited via item 6.10"
+      }
+    }
+  ]
+}
