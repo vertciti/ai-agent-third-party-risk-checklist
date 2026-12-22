@@ -8,6 +8,8 @@ Public discussion draft v0.1, December 2026 — not a standard, not a certificat
 
 > Status: an independent, public contribution offered for formation-stage discussion of shared third-party assessment standards. It is not a standard, not a certification scheme, and not endorsed by any standards body or regulator. It builds on the life-cycle structure of the 2023 *Interagency Guidance on Third-Party Relationships: Risk Management* (Board of Governors of the Federal Reserve System, FDIC, and OCC; final June 6, 2023; 88 FR 37920) and adds the risk surface that appears when the third party is not only a company supplying software, but a system that can act.
 
+**Companion note (W2):** [Terminology Alignment Note](docs/w2-terminology-alignment.md) — four cross-guidance term fixes and three proposed definitions.
+
 ---
 
 ## 0. Scope and definitions
